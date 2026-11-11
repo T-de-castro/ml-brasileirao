@@ -5,9 +5,15 @@ Configurações do Projeto Futebol ML
 """
 
 import os
+from datetime import date
+from pathlib import Path
 from dotenv import load_dotenv
 
-load_dotenv()
+ROOT_DIR = Path(__file__).resolve().parent
+DATA_DIR = ROOT_DIR / "data"
+MODEL_DIR = ROOT_DIR / "models"
+
+load_dotenv(ROOT_DIR / ".env")
 
 # ==========================================================
 # API BSD
@@ -32,19 +38,22 @@ FIRST_SEASON = 2018
 # ==========================================================
 
 DB_HOST = "localhost"
-
 DB_PORT = 5433
-
 DB_NAME = "futebol_ml"
-
+DB_DW_NAME = "dw_futebol_ml"
 DB_USER = "postgres"
-
 DB_PASSWORD = "Teste55"
 
 DATABASE_URL = (
     f"postgresql+psycopg://"
     f"{DB_USER}:{DB_PASSWORD}"
     f"@{DB_HOST}:{DB_PORT}/{DB_NAME}"
+)
+
+DW_DATABASE_URL = (
+    f"postgresql+psycopg://"
+    f"{DB_USER}:{DB_PASSWORD}"
+    f"@{DB_HOST}:{DB_PORT}/{DB_DW_NAME}"
 )
 
 
@@ -56,9 +65,15 @@ RANDOM_STATE = 42
 
 TEST_YEAR = 2025
 
-TRAIN_START_YEAR = 2018
+ML_ENV = os.getenv("ML_ENV", "development").lower()
+CURRENT_SEASON = int(os.getenv("CURRENT_SEASON", str(date.today().year)))
+
+TRAIN_START_YEAR = 2020
 
 TRAIN_END_YEAR = 2024
+
+# Configuração de fallback para backtests históricos sem seleção automática.
+BEST_PRODUCTION_MODEL = "Extra Trees"
 
 
 # ==========================================================

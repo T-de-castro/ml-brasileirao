@@ -1,0 +1,10 @@
+joblib
+numpy
+pandas
+psycopg[binary]
+python-dotenv
+requests
+scikit-learn
+sqlalchemy
+streamlit
+xgboost

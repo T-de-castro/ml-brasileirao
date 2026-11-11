@@ -82,15 +82,12 @@ class EventsService:
     # =====================================================
 
     @staticmethod
-    def to_database(event):
-
-        print(event)
-        
+    def to_database(event, temporada=None):
         return {
 
             "id_partida": event["id"],
 
-            "temporada": event["season_id"],
+            "temporada": temporada if temporada is not None else event["season_id"],
 
             "rodada": event["round_number"],
 

@@ -8,6 +8,8 @@ from sklearn.ensemble import RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.preprocessing import StandardScaler
 from sklearn.pipeline import Pipeline
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import OneHotEncoder
 
 from xgboost import XGBClassifier
 
@@ -48,7 +50,16 @@ class Models:
 
         return Pipeline([
 
-            ("scaler", StandardScaler()),
+            ("preprocess", ColumnTransformer([
+                ("numeric", StandardScaler(), lambda columns: [
+                    column for column in columns
+                    if column not in ["id_mandante", "id_visitante"]
+                ]),
+                ("teams", OneHotEncoder(handle_unknown="ignore"), [
+                    "id_mandante",
+                    "id_visitante"
+                ])
+            ])),
 
             ("model",
 
@@ -58,7 +69,7 @@ class Models:
 
                     random_state=RANDOM_STATE,
 
-                    multi_class="multinomial"
+                    solver="lbfgs"
 
                 )
 

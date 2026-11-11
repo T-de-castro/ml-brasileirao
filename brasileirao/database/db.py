@@ -7,16 +7,30 @@ Conexão com PostgreSQL
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-from config import DATABASE_URL
+from config import DATABASE_URL, DW_DATABASE_URL
 
 
 # ==========================================================
-# Engine
+# Engine Banco Operacional
 # ==========================================================
 
 print(DATABASE_URL)
+
 engine = create_engine(
     DATABASE_URL,
+    pool_pre_ping=True,
+    echo=False
+)
+
+
+# ==========================================================
+# Engine Data Warehouse
+# ==========================================================
+
+print(DW_DATABASE_URL)
+
+dw_engine = create_engine(
+    DW_DATABASE_URL,
     pool_pre_ping=True,
     echo=False
 )
@@ -34,37 +48,27 @@ SessionLocal = sessionmaker(
 
 
 # ==========================================================
-# Retorna uma sessão do banco
+# Retorna uma sessão do banco operacional
 # ==========================================================
 
 def get_session():
-    """
-    Retorna uma nova sessão do banco.
-
-    Exemplo:
-        session = get_session()
-
-        try:
-            ...
-        finally:
-            session.close()
-    """
     return SessionLocal()
 
 
 # ==========================================================
-# Retorna apenas a engine
+# Retorna engine do banco operacional
 # ==========================================================
 
 def get_engine():
-    """
-    Retorna a engine SQLAlchemy.
-
-    Útil para Pandas:
-
-        df.to_sql(..., con=get_engine())
-    """
     return engine
+
+
+# ==========================================================
+# Retorna engine do DW
+# ==========================================================
+
+def get_dw_engine():
+    return dw_engine
 
 
 # ==========================================================
@@ -72,14 +76,12 @@ def get_engine():
 # ==========================================================
 
 def test_connection():
-    """
-    Testa se o banco está acessível.
-    """
 
     try:
 
         with engine.connect() as conn:
-            print("✓ Conectado ao PostgreSQL.")
+
+            print("Conectado ao PostgreSQL.")
 
         return True
 
