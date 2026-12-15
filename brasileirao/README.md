@@ -7,7 +7,8 @@ Sistema para sincronizar partidas do Campeonato Brasileiro, gerar features histo
 - `api/`: cliente e servicos da API BSD Sports.
 - `core/`: regras compartilhadas, nomes de times e calculos historicos.
 - `data/`: planilhas usadas pelo ETL.
-- `database/`: schema PostgreSQL e conexao.
+- `database/`: schemas PostgreSQL, conexao e carga do Data Warehouse.
+- `docs/`: scripts SQL para os bancos e modelos conceituais.
 - `etl/`: importacao de planilhas, sincronizacao da API e geracao de features.
 - `interface/`: aplicacao Streamlit.
 - `ml/`: dataset, treinamento e previsoes.
@@ -18,16 +19,22 @@ Sistema para sincronizar partidas do Campeonato Brasileiro, gerar features histo
 
 - Python 3.13 ou superior.
 - PostgreSQL acessivel em `localhost:5433`.
-- Banco `futebol_ml` criado.
-- Copie `.env.example` para `.env` na raiz do projeto e preencha o token da API BSD:
+- Bancos `futebol_ml` e `dw_futebol_ml` criados.
+- Copie `.env.example` para `.env` e `config.py.example` para `config.py` nesta pasta. Preencha o token BSD e os dados locais de conexao:
 
 ```env
 BSD_API_TOKEN=seu_token
 ML_ENV=development
 CURRENT_SEASON=2026
+DB_HOST=localhost
+DB_PORT=5433
+DB_NAME=futebol_ml
+DB_DW_NAME=dw_futebol_ml
+DB_USER=seu_usuario
+DB_PASSWORD=sua_senha
 ```
 
-As demais configuracoes ficam em `config.py`, incluindo banco, liga e temporadas.
+`config.py` e `.env` sao arquivos locais ignorados pelo Git. As configuracoes de liga e temporadas permanecem em `config.py`.
 
 ## Instalar
 
@@ -37,7 +44,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Crie as tabelas uma vez usando `database/create.sql`. O arquivo remove e recria as tabelas; nao execute novamente em um banco com dados que deseja preservar.
+Para criar os bancos, execute `docs/Banco Operacional/01_banco_operacional.sql` no banco operacional e, no banco `dw_futebol_ml`, execute `docs/DW/01_dw_schema.sql` seguido de `docs/DW/02_dw_procedure.sql`. Os scripts criam objetos ausentes sem apagar tabelas ou dados existentes. As versoes de origem ficam em `database/create.sql`, `database/dw_create.sql` e `database/dw_procedure.sql`.
 
 ## Executar a interface
 

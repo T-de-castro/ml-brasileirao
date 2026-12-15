@@ -5,6 +5,7 @@ Atualização do Data Warehouse
 """
 
 from sqlalchemy import text
+from sqlalchemy.engine import URL
 
 from config import DB_HOST, DB_PORT, DB_NAME, DB_USER, DB_PASSWORD
 from database.db import get_dw_engine
@@ -17,6 +18,14 @@ def atualizar_dw():
     try:
 
         with engine.begin() as conn:
+            connection_string = URL.create(
+                "postgresql",
+                username=DB_USER,
+                password=DB_PASSWORD,
+                host=DB_HOST,
+                port=DB_PORT,
+                database=DB_NAME,
+            ).render_as_string(hide_password=False)
             conn.execute(text("""
                 ALTER TABLE fato_previsao
                     ADD COLUMN IF NOT EXISTS previsao_extra_trees VARCHAR(20),
@@ -27,11 +36,8 @@ def atualizar_dw():
                     ADD COLUMN IF NOT EXISTS previsao_poisson VARCHAR(20)
             """))
             conn.execute(
-                text("CALL sp_atualizar_dw();")
-            )
-            connection_string = (
-                f"host={DB_HOST} port={DB_PORT} dbname={DB_NAME} "
-                f"user={DB_USER} password={DB_PASSWORD}"
+                text("CALL sp_atualizar_dw(:connection_string)"),
+                {"connection_string": connection_string},
             )
             conn.execute(text("""
                 UPDATE fato_previsao destino

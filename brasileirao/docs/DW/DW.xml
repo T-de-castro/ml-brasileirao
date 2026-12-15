@@ -1,0 +1,1629 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<MER>
+	<Informacoes>
+		<Posicao Left="0" Top="0"/>
+		<TotalItens Valor="500"/>
+		<Tipo Valor="CONCEITUAL"/>
+		<Versao Valor="1.0.0"/>
+	</Informacoes>
+	<Entidades>
+    <Entidade nome="d_times" id="1">
+      <Left Valor="411"/>
+      <Top Valor="183"/>
+      <Width Valor="102"/>
+      <Height Valor="66"/>
+      <Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_time" id="3">
+          <Left Valor="548"/>
+          <Top Valor="186"/>
+          <Width Valor="70"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="-1"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="5"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="1">
+              <MostraCardinalidade Valor="0" Card_id="4"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="nome" id="6">
+          <Left Valor="548"/>
+          <Top Valor="197"/>
+          <Width Valor="59"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="8"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="1">
+              <MostraCardinalidade Valor="0" Card_id="7"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="sigla" id="9">
+          <Left Valor="548"/>
+          <Top Valor="230"/>
+          <Width Valor="53"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="11"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="1">
+              <MostraCardinalidade Valor="0" Card_id="10"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="id_time_origem" id="150">
+          <Left Valor="548"/>
+          <Top Valor="208"/>
+          <Width Valor="117"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="152"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="1">
+              <MostraCardinalidade Valor="0" Card_id="151"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+      </Atributos>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <AutoRelacoes AutoRelacionado="0"/>
+      <Especializacoes ehEsp="0"/>
+    </Entidade>
+    <Entidade nome="fato_partidas" id="2">
+      <Left Valor="550"/>
+      <Top Valor="339"/>
+      <Width Valor="102"/>
+      <Height Valor="66"/>
+      <Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_partida" id="27">
+          <Left Valor="685"/>
+          <Top Valor="343"/>
+          <Width Valor="85"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="-1"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="29"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="28"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="rodada" id="55">
+          <Left Valor="456"/>
+          <Top Valor="387"/>
+          <Width Valor="67"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="57"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="56"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="temporada" id="58">
+          <Left Valor="685"/>
+          <Top Valor="354"/>
+          <Width Valor="90"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="60"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="59"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="id_data" id="61">
+          <Left Valor="454"/>
+          <Top Valor="376"/>
+          <Width Valor="70"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="63"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="62"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="id_clube_mandante" id="64">
+          <Left Valor="685"/>
+          <Top Valor="365"/>
+          <Width Valor="139"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="66"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="65"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="id_clube_visitante" id="67">
+          <Left Valor="398"/>
+          <Top Valor="343"/>
+          <Width Valor="131"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="69"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="68"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="gols_mandante" id="70">
+          <Left Valor="685"/>
+          <Top Valor="376"/>
+          <Width Valor="115"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="72"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="71"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="gols_visitante" id="73">
+          <Left Valor="419"/>
+          <Top Valor="354"/>
+          <Width Valor="107"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="75"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="74"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="resultado" id="76">
+          <Left Valor="685"/>
+          <Top Valor="387"/>
+          <Width Valor="81"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="78"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="77"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="status" id="79">
+          <Left Valor="462"/>
+          <Top Valor="365"/>
+          <Width Valor="63"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="81"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="2">
+              <MostraCardinalidade Valor="0" Card_id="80"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+      </Atributos>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <AutoRelacoes AutoRelacionado="0"/>
+      <Especializacoes ehEsp="0"/>
+    </Entidade>
+    <Entidade nome="d_calendario" id="30">
+      <Left Valor="578"/>
+      <Top Valor="529"/>
+      <Width Valor="102"/>
+      <Height Valor="66"/>
+      <Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_data" id="31">
+          <Left Valor="709"/>
+          <Top Valor="534"/>
+          <Width Valor="70"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="-1"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="33"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="32"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="data" id="34">
+          <Left Valor="490"/>
+          <Top Valor="560"/>
+          <Width Valor="53"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="36"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="35"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="dia" id="37">
+          <Left Valor="710"/>
+          <Top Valor="547"/>
+          <Width Valor="44"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="39"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="38"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="mes" id="40">
+          <Left Valor="493"/>
+          <Top Valor="573"/>
+          <Width Valor="51"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="42"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="41"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="nome_mes" id="43">
+          <Left Valor="708"/>
+          <Top Valor="560"/>
+          <Width Valor="90"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="45"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="44"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="trimestre" id="46">
+          <Left Valor="460"/>
+          <Top Valor="534"/>
+          <Width Valor="81"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="48"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="47"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="ano" id="49">
+          <Left Valor="710"/>
+          <Top Valor="573"/>
+          <Width Valor="48"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="51"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="50"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="dia_semana" id="52">
+          <Left Valor="446"/>
+          <Top Valor="547"/>
+          <Width Valor="96"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="54"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="30">
+              <MostraCardinalidade Valor="0" Card_id="53"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+      </Atributos>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <AutoRelacoes AutoRelacionado="0"/>
+      <Especializacoes ehEsp="0"/>
+    </Entidade>
+    <Entidade nome="fato_previsao" id="82">
+      <Left Valor="1111"/>
+      <Top Valor="336"/>
+      <Width Valor="102"/>
+      <Height Valor="66"/>
+      <Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_previsao" id="83">
+          <Left Valor="1248"/>
+          <Top Valor="341"/>
+          <Width Valor="93"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="-1"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="85"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="84"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="id_partida" id="86">
+          <Left Valor="991"/>
+          <Top Valor="383"/>
+          <Width Valor="85"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="88"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="87"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="prob_vitoria_mandante" id="89">
+          <Left Valor="914"/>
+          <Top Valor="339"/>
+          <Width Valor="162"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="91"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="90"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="prob_vitoria_visitante" id="92">
+          <Left Valor="922"/>
+          <Top Valor="361"/>
+          <Width Valor="154"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="94"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="93"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="prob_empate" id="95">
+          <Left Valor="972"/>
+          <Top Valor="350"/>
+          <Width Valor="104"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="97"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="96"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_resultado" id="98">
+          <Left Valor="1248"/>
+          <Top Valor="381"/>
+          <Width Valor="137"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="100"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="99"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="modelo" id="101">
+          <Left Valor="1007"/>
+          <Top Valor="372"/>
+          <Width Valor="69"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="2"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="103"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="102"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="data_previsao" id="104">
+          <Left Valor="1248"/>
+          <Top Valor="368"/>
+          <Width Valor="109"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="106"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="105"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="resultado_real" id="110">
+          <Left Valor="1248"/>
+          <Top Valor="355"/>
+          <Width Valor="110"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="112"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="82">
+              <MostraCardinalidade Valor="0" Card_id="111"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="gols_mandante_previstos" id="271">
+          <Left Valor="1248"/><Top Valor="394"/><Width Valor="170"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="272"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="273"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="gols_visitante_previstos" id="274">
+          <Left Valor="1248"/><Top Valor="407"/><Width Valor="164"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="275"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="276"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="placar_mandante_previsto" id="277">
+          <Left Valor="1248"/><Top Valor="420"/><Width Valor="184"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="278"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="279"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="placar_visitante_previsto" id="280">
+          <Left Valor="1248"/><Top Valor="433"/><Width Valor="176"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="281"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="282"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_gols_resultado" id="283">
+          <Left Valor="1248"/><Top Valor="446"/><Width Valor="177"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="284"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="285"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_extra_trees" id="286">
+          <Left Valor="1248"/><Top Valor="459"/><Width Valor="149"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="287"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="288"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_regressao_logistica" id="289">
+          <Left Valor="1248"/><Top Valor="472"/><Width Valor="200"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="290"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="291"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_xgboost" id="292">
+          <Left Valor="1248"/><Top Valor="485"/><Width Valor="133"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="293"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="294"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_arvore_decisao" id="295">
+          <Left Valor="1248"/><Top Valor="498"/><Width Valor="181"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="296"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="297"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_floresta_aleatoria" id="298">
+          <Left Valor="1248"/><Top Valor="511"/><Width Valor="190"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="299"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="300"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+        <Atributo nome="previsao_poisson" id="301">
+          <Left Valor="1248"/><Top Valor="524"/><Width Valor="133"/><Height Valor="16"/>
+          <Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario>
+          <Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/>
+          <Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="302"/>
+          <Ligacoes><Ligacao Destino_ID="82"><MostraCardinalidade Valor="0" Card_id="303"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao></Ligacoes>
+        </Atributo>
+      </Atributos>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <AutoRelacoes AutoRelacionado="0"/>
+      <Especializacoes ehEsp="0"/>
+    </Entidade>
+    <Entidade nome="time_partida" id="249">
+      <Left Valor="803"/>
+      <Top Valor="181"/>
+      <Width Valor="102"/>
+      <Height Valor="66"/>
+      <Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_time_partida" id="250">
+          <Left Valor="940"/>
+          <Top Valor="186"/>
+          <Width Valor="118"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="-1"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="252"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="249">
+              <MostraCardinalidade Valor="0" Card_id="251"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="id_partida" id="253">
+          <Left Valor="940"/>
+          <Top Valor="225"/>
+          <Width Valor="85"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="255"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="249">
+              <MostraCardinalidade Valor="0" Card_id="254"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="id_time" id="256">
+          <Left Valor="940"/>
+          <Top Valor="199"/>
+          <Width Valor="70"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="258"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="249">
+              <MostraCardinalidade Valor="0" Card_id="257"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+        <Atributo nome="tipo" id="259">
+          <Left Valor="940"/>
+          <Top Valor="212"/>
+          <Width Valor="49"/>
+          <Height Valor="16"/>
+          <Fonte default="-1"/>
+          <Atributos/>
+          <AtributosOcultos/>
+          <Dicionario></Dicionario>
+          <Nula Valor="0"/>
+          <Observacao></Observacao>
+          <Anexos/>
+          <MaxCard Valor="1"/>
+          <MinCard Valor="1"/>
+          <Composto Valor="0"/>
+          <Identificador Valor="0"/>
+          <Tipo Valor="Texto(1)"/>
+          <Multivalorado Valor="0"/>
+          <Orientacao Valor="3"/>
+          <TamAuto Valor="-1"/>
+          <Desvio Valor="10"/>
+          <BarraID Valor="261"/>
+          <Ligacoes>
+            <Ligacao Destino_ID="249">
+              <MostraCardinalidade Valor="0" Card_id="260"/>
+              <Cardinalidades Cardinalidade="4"/>
+              <Orientacao Valor="0"/>
+              <Fraca Valor="0"/>
+            </Ligacao>
+          </Ligacoes>
+        </Atributo>
+      </Atributos>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <AutoRelacoes AutoRelacionado="0"/>
+      <Especializacoes ehEsp="0"/>
+    </Entidade>
+    <Entidade nome="fato_estatisticas_partida" id="304">
+      <Left Valor="315"/><Top Valor="500"/><Width Valor="180"/><Height Valor="66"/><Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_partida" id="305"><Left Valor="180"/><Top Valor="510"/><Width Valor="85"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="-1"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="306"/><Ligacoes/></Atributo>
+        <Atributo nome="posse_mandante" id="307"><Left Valor="180"/><Top Valor="523"/><Width Valor="124"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="308"/><Ligacoes/></Atributo>
+        <Atributo nome="posse_visitante" id="309"><Left Valor="180"/><Top Valor="536"/><Width Valor="116"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="310"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_mandante" id="311"><Left Valor="180"/><Top Valor="549"/><Width Valor="128"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="312"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_visitante" id="313"><Left Valor="180"/><Top Valor="562"/><Width Valor="120"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="314"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_gol_mandante" id="315"><Left Valor="180"/><Top Valor="575"/><Width Valor="150"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="316"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_gol_visitante" id="317"><Left Valor="180"/><Top Valor="588"/><Width Valor="142"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="318"/><Ligacoes/></Atributo>
+        <Atributo nome="passes_mandante" id="319"><Left Valor="180"/><Top Valor="601"/><Width Valor="130"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="320"/><Ligacoes/></Atributo>
+        <Atributo nome="passes_visitante" id="321"><Left Valor="180"/><Top Valor="614"/><Width Valor="122"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="322"/><Ligacoes/></Atributo>
+        <Atributo nome="passes_certos_mandante" id="323"><Left Valor="180"/><Top Valor="627"/><Width Valor="170"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="324"/><Ligacoes/></Atributo>
+        <Atributo nome="passes_certos_visitante" id="325"><Left Valor="180"/><Top Valor="640"/><Width Valor="162"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="326"/><Ligacoes/></Atributo>
+        <Atributo nome="precisao_passes_mandante" id="327"><Left Valor="180"/><Top Valor="653"/><Width Valor="176"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="328"/><Ligacoes/></Atributo>
+        <Atributo nome="precisao_passes_visitante" id="329"><Left Valor="180"/><Top Valor="666"/><Width Valor="168"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="330"/><Ligacoes/></Atributo>
+        <Atributo nome="escanteios_mandante" id="331"><Left Valor="180"/><Top Valor="679"/><Width Valor="153"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="332"/><Ligacoes/></Atributo>
+        <Atributo nome="escanteios_visitante" id="333"><Left Valor="180"/><Top Valor="692"/><Width Valor="145"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="334"/><Ligacoes/></Atributo>
+        <Atributo nome="xg_mandante" id="335"><Left Valor="180"/><Top Valor="705"/><Width Valor="98"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="336"/><Ligacoes/></Atributo>
+        <Atributo nome="xg_visitante" id="337"><Left Valor="180"/><Top Valor="718"/><Width Valor="90"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="338"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_dentro_area_mandante" id="339"><Left Valor="180"/><Top Valor="731"/><Width Valor="192"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="340"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_dentro_area_visitante" id="341"><Left Valor="180"/><Top Valor="744"/><Width Valor="184"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="342"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_fora_area_mandante" id="343"><Left Valor="180"/><Top Valor="757"/><Width Valor="185"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="344"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_fora_area_visitante" id="345"><Left Valor="180"/><Top Valor="770"/><Width Valor="177"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="346"/><Ligacoes/></Atributo>
+        <Atributo nome="grandes_chances_mandante" id="347"><Left Valor="180"/><Top Valor="783"/><Width Valor="184"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="348"/><Ligacoes/></Atributo>
+        <Atributo nome="grandes_chances_visitante" id="349"><Left Valor="180"/><Top Valor="796"/><Width Valor="176"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="350"/><Ligacoes/></Atributo>
+        <Atributo nome="grandes_chances_marcadas_mandante" id="351"><Left Valor="180"/><Top Valor="809"/><Width Valor="245"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="352"/><Ligacoes/></Atributo>
+        <Atributo nome="grandes_chances_marcadas_visitante" id="353"><Left Valor="180"/><Top Valor="822"/><Width Valor="237"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="354"/><Ligacoes/></Atributo>
+      </Atributos><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><AutoRelacoes AutoRelacionado="0"/><Especializacoes ehEsp="0"/>
+    </Entidade>
+    <Entidade nome="fato_estatisticas_jogador" id="355">
+      <Left Valor="980"/><Top Valor="550"/><Width Valor="170"/><Height Valor="66"/><Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_partida" id="356"><Left Valor="1140"/><Top Valor="555"/><Width Valor="85"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="-1"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="357"/><Ligacoes/></Atributo>
+        <Atributo nome="id_jogador" id="358"><Left Valor="1140"/><Top Valor="568"/><Width Valor="92"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="-1"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="359"/><Ligacoes/></Atributo>
+        <Atributo nome="temporada" id="360"><Left Valor="1140"/><Top Valor="581"/><Width Valor="90"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="361"/><Ligacoes/></Atributo>
+        <Atributo nome="nome_jogador" id="362"><Left Valor="1140"/><Top Valor="594"/><Width Valor="112"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="363"/><Ligacoes/></Atributo>
+        <Atributo nome="id_time" id="364"><Left Valor="1140"/><Top Valor="607"/><Width Valor="70"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="365"/><Ligacoes/></Atributo>
+        <Atributo nome="nome_time" id="366"><Left Valor="1140"/><Top Valor="620"/><Width Valor="92"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="367"/><Ligacoes/></Atributo>
+        <Atributo nome="jogou" id="368"><Left Valor="1140"/><Top Valor="633"/><Width Valor="59"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="369"/><Ligacoes/></Atributo>
+        <Atributo nome="gols" id="370"><Left Valor="1140"/><Top Valor="646"/><Width Valor="49"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="371"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes" id="372"><Left Valor="1140"/><Top Valor="659"/><Width Valor="61"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="373"/><Ligacoes/></Atributo>
+        <Atributo nome="chutes_no_alvo" id="374"><Left Valor="1140"/><Top Valor="672"/><Width Valor="115"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="375"/><Ligacoes/></Atributo>
+        <Atributo nome="xg" id="376"><Left Valor="1140"/><Top Valor="685"/><Width Valor="43"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="377"/><Ligacoes/></Atributo>
+        <Atributo nome="passes" id="378"><Left Valor="1140"/><Top Valor="698"/><Width Valor="62"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="3"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="379"/><Ligacoes/></Atributo>
+      </Atributos><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><AutoRelacoes AutoRelacionado="0"/><Especializacoes ehEsp="0"/>
+    </Entidade>
+    <Entidade nome="log_carga_dw" id="380">
+      <Left Valor="50"/><Top Valor="700"/><Width Valor="120"/><Height Valor="66"/><Fonte default="-1"/>
+      <Atributos>
+        <Atributo nome="id_carga" id="381"><Left Valor="-40"/><Top Valor="705"/><Width Valor="74"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="-1"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="382"/><Ligacoes/></Atributo>
+        <Atributo nome="inicio" id="383"><Left Valor="-40"/><Top Valor="718"/><Width Valor="59"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="384"/><Ligacoes/></Atributo>
+        <Atributo nome="fim" id="385"><Left Valor="-40"/><Top Valor="731"/><Width Valor="43"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="386"/><Ligacoes/></Atributo>
+        <Atributo nome="status" id="387"><Left Valor="-40"/><Top Valor="744"/><Width Valor="63"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="388"/><Ligacoes/></Atributo>
+        <Atributo nome="mensagem" id="389"><Left Valor="-40"/><Top Valor="757"/><Width Valor="85"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="390"/><Ligacoes/></Atributo>
+        <Atributo nome="registros_partidas" id="391"><Left Valor="-40"/><Top Valor="770"/><Width Valor="132"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="392"/><Ligacoes/></Atributo>
+        <Atributo nome="registros_previsoes" id="393"><Left Valor="-40"/><Top Valor="783"/><Width Valor="140"/><Height Valor="16"/><Fonte default="-1"/><Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><MaxCard Valor="1"/><MinCard Valor="1"/><Composto Valor="0"/><Identificador Valor="0"/><Tipo Valor="Texto(1)"/><Multivalorado Valor="0"/><Orientacao Valor="2"/><TamAuto Valor="-1"/><Desvio Valor="10"/><BarraID Valor="394"/><Ligacoes/></Atributo>
+      </Atributos><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/><AutoRelacoes AutoRelacionado="0"/><Especializacoes ehEsp="0"/>
+    </Entidade>
+  </Entidades>
+	<Relacoes>
+    <Relacao nome="Relação_1" id="113">
+      <Left Valor="512"/>
+      <Top Valor="439"/>
+      <Width Valor="102"/>
+      <Height Valor="51"/>
+      <Fonte default="-1"/>
+      <Atributos/>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <Ligacoes>
+        <Ligacao Destino_ID="2">
+          <MostraCardinalidade Valor="-1" Card_id="114"/>
+          <Cardinalidades Cardinalidade="3">
+            <Cardinalidade nome="" id="114">
+              <Left Valor="584"/>
+              <Top Valor="406"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="3"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="-1"/>
+        </Ligacao>
+        <Ligacao Destino_ID="30">
+          <MostraCardinalidade Valor="-1" Card_id="115"/>
+          <Cardinalidades Cardinalidade="1">
+            <Cardinalidade nome="" id="115">
+              <Left Valor="629"/>
+              <Top Valor="514"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="1"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="0"/>
+        </Ligacao>
+      </Ligacoes>
+    </Relacao>
+    <Relacao nome="Relação_3" id="119">
+      <Left Valor="826"/>
+      <Top Valor="427"/>
+      <Width Valor="102"/>
+      <Height Valor="51"/>
+      <Fonte default="-1"/>
+      <Atributos/>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <Ligacoes>
+        <Ligacao Destino_ID="2">
+          <MostraCardinalidade Valor="-1" Card_id="120"/>
+          <Cardinalidades Cardinalidade="1">
+            <Cardinalidade nome="" id="120">
+              <Left Valor="618"/>
+              <Top Valor="406"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="1"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="0"/>
+        </Ligacao>
+        <Ligacao Destino_ID="82">
+          <MostraCardinalidade Valor="-1" Card_id="121"/>
+          <Cardinalidades Cardinalidade="4">
+            <Cardinalidade nome="" id="121">
+              <Left Valor="1162"/>
+              <Top Valor="403"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="4"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="-1"/>
+        </Ligacao>
+      </Ligacoes>
+    </Relacao>
+    <Relacao nome="Relação_2" id="262">
+      <Left Valor="651"/>
+      <Top Valor="117"/>
+      <Width Valor="102"/>
+      <Height Valor="51"/>
+      <Fonte default="-1"/>
+      <Atributos/>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <Ligacoes>
+        <Ligacao Destino_ID="1">
+          <MostraCardinalidade Valor="-1" Card_id="263"/>
+          <Cardinalidades Cardinalidade="1">
+            <Cardinalidade nome="" id="263">
+              <Left Valor="460"/>
+              <Top Valor="161"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="1"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="0"/>
+        </Ligacao>
+        <Ligacao Destino_ID="249">
+          <MostraCardinalidade Valor="-1" Card_id="264"/>
+          <Cardinalidades Cardinalidade="4">
+            <Cardinalidade nome="" id="264">
+              <Left Valor="854"/>
+              <Top Valor="166"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="4"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="0"/>
+        </Ligacao>
+      </Ligacoes>
+    </Relacao>
+    <Relacao nome="Relação_4" id="268">
+      <Left Valor="632"/>
+      <Top Valor="260"/>
+      <Width Valor="102"/>
+      <Height Valor="51"/>
+      <Fonte default="-1"/>
+      <Atributos/>
+      <AtributosOcultos/>
+      <Dicionario></Dicionario>
+      <Nula Valor="0"/>
+      <Observacao></Observacao>
+      <Anexos/>
+      <Ligacoes>
+        <Ligacao Destino_ID="2">
+          <MostraCardinalidade Valor="-1" Card_id="269"/>
+          <Cardinalidades Cardinalidade="1">
+            <Cardinalidade nome="" id="269">
+              <Left Valor="601"/>
+              <Top Valor="324"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="1"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="0"/>
+        </Ligacao>
+        <Ligacao Destino_ID="249">
+          <MostraCardinalidade Valor="-1" Card_id="270"/>
+          <Cardinalidades Cardinalidade="3">
+            <Cardinalidade nome="" id="270">
+              <Left Valor="854"/>
+              <Top Valor="248"/>
+              <Width Valor="40"/>
+              <Height Valor="20"/>
+              <Fonte default="-1"/>
+              <Atributos/>
+              <AtributosOcultos/>
+              <Dicionario></Dicionario>
+              <Nula Valor="0"/>
+              <Observacao></Observacao>
+              <Anexos/>
+              <Cor Valor="15780518"/>
+              <TamAuto Valor="-1"/>
+              <Tipo Valor="0"/>
+              <TextAlin Valor="0"/>
+              <Card Valor="3"/>
+              <Fixa Valor="0"/>
+              <Ligacoes/>
+            </Cardinalidade>
+          </Cardinalidades>
+          <Orientacao Valor="0"/>
+          <Fraca Valor="0"/>
+        </Ligacao>
+      </Ligacoes>
+    </Relacao>
+    <Relacao nome="possui_estatisticas" id="395">
+      <Left Valor="420"/><Top Valor="430"/><Width Valor="102"/><Height Valor="51"/><Fonte default="-1"/>
+      <Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/>
+      <Ligacoes>
+        <Ligacao Destino_ID="2"><MostraCardinalidade Valor="-1" Card_id="396"/><Cardinalidades Cardinalidade="1"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao>
+        <Ligacao Destino_ID="304"><MostraCardinalidade Valor="-1" Card_id="397"/><Cardinalidades Cardinalidade="3"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao>
+      </Ligacoes>
+    </Relacao>
+    <Relacao nome="registra" id="398">
+      <Left Valor="760"/><Top Valor="500"/><Width Valor="102"/><Height Valor="51"/><Fonte default="-1"/>
+      <Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/>
+      <Ligacoes>
+        <Ligacao Destino_ID="2"><MostraCardinalidade Valor="-1" Card_id="399"/><Cardinalidades Cardinalidade="1"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao>
+        <Ligacao Destino_ID="355"><MostraCardinalidade Valor="-1" Card_id="400"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao>
+      </Ligacoes>
+    </Relacao>
+    <Relacao nome="jogador_do_time" id="401">
+      <Left Valor="720"/><Top Valor="100"/><Width Valor="102"/><Height Valor="51"/><Fonte default="-1"/>
+      <Atributos/><AtributosOcultos/><Dicionario></Dicionario><Nula Valor="0"/><Observacao></Observacao><Anexos/>
+      <Ligacoes>
+        <Ligacao Destino_ID="1"><MostraCardinalidade Valor="-1" Card_id="402"/><Cardinalidades Cardinalidade="1"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao>
+        <Ligacao Destino_ID="355"><MostraCardinalidade Valor="-1" Card_id="403"/><Cardinalidades Cardinalidade="4"/><Orientacao Valor="0"/><Fraca Valor="0"/></Ligacao>
+      </Ligacoes>
+    </Relacao>
+  </Relacoes>
+	<EntAssoss>
+	</EntAssoss>
+	<Texto>
+	</Texto>
+</MER>

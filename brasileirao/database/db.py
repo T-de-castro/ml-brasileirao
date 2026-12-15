@@ -14,8 +14,6 @@ from config import DATABASE_URL, DW_DATABASE_URL
 # Engine Banco Operacional
 # ==========================================================
 
-print(DATABASE_URL)
-
 engine = create_engine(
     DATABASE_URL,
     pool_pre_ping=True,
@@ -26,8 +24,6 @@ engine = create_engine(
 # ==========================================================
 # Engine Data Warehouse
 # ==========================================================
-
-print(DW_DATABASE_URL)
 
 dw_engine = create_engine(
     DW_DATABASE_URL,

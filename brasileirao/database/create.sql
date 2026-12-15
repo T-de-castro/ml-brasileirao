@@ -3,17 +3,11 @@
 -- PostgreSQL
 -- ==========================================
 
-DROP TABLE IF EXISTS features CASCADE;
-DROP TABLE IF EXISTS previsoes CASCADE;
-DROP TABLE IF EXISTS estatisticas_partida CASCADE;
-DROP TABLE IF EXISTS partidas CASCADE;
-DROP TABLE IF EXISTS times CASCADE;
-
 -- ==========================================
 -- TABELA TIMES
 -- ==========================================
 
-CREATE TABLE times (
+CREATE TABLE IF NOT EXISTS times (
     id_time INTEGER PRIMARY KEY,
     nome VARCHAR(100) NOT NULL,
     sigla VARCHAR(10)
@@ -23,7 +17,7 @@ CREATE TABLE times (
 -- TABELA PARTIDAS
 -- ==========================================
 
-CREATE TABLE partidas (
+CREATE TABLE IF NOT EXISTS partidas (
 
     id_partida INTEGER PRIMARY KEY,
     temporada INTEGER NOT NULL,
@@ -51,7 +45,7 @@ CREATE TABLE partidas (
 -- TABELA ESTATÍSTICAS
 -- ==========================================
 
-CREATE TABLE estatisticas_partida (
+CREATE TABLE IF NOT EXISTS estatisticas_partida (
 
     id_estatistica SERIAL PRIMARY KEY,
     id_partida INTEGER UNIQUE NOT NULL,
@@ -77,6 +71,18 @@ CREATE TABLE estatisticas_partida (
     impedimentos_visitante SMALLINT,
     precisao_passes_mandante NUMERIC(6,3),
     precisao_passes_visitante NUMERIC(6,3),
+    passes_certos_mandante DOUBLE PRECISION,
+    passes_certos_visitante DOUBLE PRECISION,
+    precisao_passes_api_mandante DOUBLE PRECISION,
+    precisao_passes_api_visitante DOUBLE PRECISION,
+    chutes_dentro_area_mandante DOUBLE PRECISION,
+    chutes_dentro_area_visitante DOUBLE PRECISION,
+    chutes_fora_area_mandante DOUBLE PRECISION,
+    chutes_fora_area_visitante DOUBLE PRECISION,
+    grandes_chances_mandante DOUBLE PRECISION,
+    grandes_chances_visitante DOUBLE PRECISION,
+    grandes_chances_marcadas_mandante DOUBLE PRECISION,
+    grandes_chances_marcadas_visitante DOUBLE PRECISION,
     CONSTRAINT fk_estatisticas_partida
         FOREIGN KEY (id_partida)
         REFERENCES partidas(id_partida)
@@ -104,10 +110,9 @@ CREATE TABLE IF NOT EXISTS estatisticas_jogador (
 -- TABELA FEATURES
 -- ==========================================
 
-CREATE TABLE features (
+CREATE TABLE IF NOT EXISTS features (
 
-    id_metrica SERIAL PRIMARY KEY,
-    id_partida INTEGER UNIQUE NOT NULL,
+    id_partida INTEGER PRIMARY KEY,
     id_mandante INTEGER,
     id_visitante INTEGER,
     rodada INTEGER,
@@ -193,26 +198,26 @@ CREATE TABLE features (
 -- ÍNDICES
 -- ==========================================
 
-CREATE INDEX idx_partidas_temporada
+CREATE INDEX IF NOT EXISTS idx_partidas_temporada
 ON partidas(temporada);
-CREATE INDEX idx_partidas_data
+CREATE INDEX IF NOT EXISTS idx_partidas_data
 ON partidas(data);
-CREATE INDEX idx_partidas_rodada
+CREATE INDEX IF NOT EXISTS idx_partidas_rodada
 ON partidas(rodada);
-CREATE INDEX idx_partidas_mandante
+CREATE INDEX IF NOT EXISTS idx_partidas_mandante
 ON partidas(id_mandante);
-CREATE INDEX idx_partidas_visitante
+CREATE INDEX IF NOT EXISTS idx_partidas_visitante
 ON partidas(id_visitante);
-CREATE INDEX idx_features_partida
+CREATE INDEX IF NOT EXISTS idx_features_partida
 ON features(id_partida);
-CREATE INDEX idx_estatisticas_partida
+CREATE INDEX IF NOT EXISTS idx_estatisticas_partida
 ON estatisticas_partida(id_partida);
 
 -- ==========================================
 -- TABELA PREVISOES
 -- ==========================================
 
-CREATE TABLE previsoes (
+CREATE TABLE IF NOT EXISTS previsoes (
 
     id_previsao SERIAL PRIMARY KEY,
 
@@ -238,7 +243,14 @@ CREATE TABLE previsoes (
 
     classe_prevista_gols VARCHAR(20),
 
-    modelo VARCHAR(100),
+    modelo VARCHAR(100) NOT NULL,
+
+    previsao_extra_trees VARCHAR(20),
+    previsao_regressao_logistica VARCHAR(20),
+    previsao_xgboost VARCHAR(20),
+    previsao_arvore_decisao VARCHAR(20),
+    previsao_floresta_aleatoria VARCHAR(20),
+    previsao_poisson VARCHAR(20),
 
     CONSTRAINT fk_previsao_partida
         FOREIGN KEY (id_partida)
@@ -247,8 +259,15 @@ CREATE TABLE previsoes (
 
 );
 
-CREATE INDEX idx_previsoes_partida
+CREATE INDEX IF NOT EXISTS idx_previsoes_partida
 ON previsoes(id_partida);
+
+CREATE TABLE IF NOT EXISTS controle_backfill_previsoes (
+    temporada INTEGER PRIMARY KEY,
+    status VARCHAR NOT NULL,
+    previsoes_geradas INTEGER NOT NULL,
+    atualizado_em TIMESTAMP NOT NULL
+);
 
 CREATE TABLE IF NOT EXISTS metricas_modelo (
     id_metrica SERIAL PRIMARY KEY,
@@ -267,7 +286,7 @@ CREATE TABLE IF NOT EXISTS metricas_modelo (
     CONSTRAINT uq_metricas_modelo UNIQUE (ambiente, temporada, rodada_ate)
 );
 
-CREATE INDEX idx_metricas_modelo_temporada
+CREATE INDEX IF NOT EXISTS idx_metricas_modelo_temporada
 ON metricas_modelo(ambiente, temporada, rodada_ate);
 
 CREATE OR REPLACE VIEW vw_bi_metricas_modelo AS

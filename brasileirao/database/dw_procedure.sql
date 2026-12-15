@@ -5,7 +5,13 @@ ALTER TABLE fato_previsao
     ADD COLUMN IF NOT EXISTS gols_visitante_previstos NUMERIC(6, 2),
     ADD COLUMN IF NOT EXISTS placar_mandante_previsto SMALLINT,
     ADD COLUMN IF NOT EXISTS placar_visitante_previsto SMALLINT,
-    ADD COLUMN IF NOT EXISTS previsao_gols_resultado CHAR(1);
+    ADD COLUMN IF NOT EXISTS previsao_gols_resultado CHAR(1),
+    ADD COLUMN IF NOT EXISTS previsao_extra_trees VARCHAR(20),
+    ADD COLUMN IF NOT EXISTS previsao_regressao_logistica VARCHAR(20),
+    ADD COLUMN IF NOT EXISTS previsao_xgboost VARCHAR(20),
+    ADD COLUMN IF NOT EXISTS previsao_arvore_decisao VARCHAR(20),
+    ADD COLUMN IF NOT EXISTS previsao_floresta_aleatoria VARCHAR(20),
+    ADD COLUMN IF NOT EXISTS previsao_poisson VARCHAR(20);
 
 CREATE TABLE IF NOT EXISTS fato_estatisticas_partida (
     id_partida INTEGER PRIMARY KEY,
@@ -93,7 +99,9 @@ BEGIN
 END;
 $$;
 
-CREATE OR REPLACE PROCEDURE sp_atualizar_dw()
+DROP PROCEDURE IF EXISTS sp_atualizar_dw();
+
+CREATE OR REPLACE PROCEDURE sp_atualizar_dw(source_connection TEXT)
 LANGUAGE plpgsql
 AS $$
 DECLARE
@@ -109,7 +117,7 @@ BEGIN
         sigla = COALESCE(NULLIF(origem.sigla, ''), destino.sigla),
         id_time_origem = origem.id_time
     FROM dblink(
-        'host=localhost port=5433 dbname=futebol_ml user=postgres password=Teste55',
+        source_connection,
         'SELECT id_time, nome, sigla FROM times'
     ) AS origem(id_time INTEGER, nome VARCHAR(100), sigla VARCHAR(10))
     WHERE destino.id_time_origem = origem.id_time
@@ -120,7 +128,7 @@ BEGIN
     WITH origem AS (
         SELECT *
         FROM dblink(
-            'host=localhost port=5433 dbname=futebol_ml user=postgres password=Teste55',
+            source_connection,
             'SELECT id_time, nome, sigla FROM times'
         ) AS t(id_time INTEGER, nome VARCHAR(100), sigla VARCHAR(10))
     ), novos AS (
@@ -156,7 +164,7 @@ BEGIN
            EXTRACT(QUARTER FROM origem.data)::INTEGER,
            TO_CHAR(origem.data, 'TMDay')
     FROM dblink(
-        'host=localhost port=5433 dbname=futebol_ml user=postgres password=Teste55',
+        source_connection,
         'SELECT DISTINCT data::date FROM partidas'
     ) AS origem(data DATE)
     ON CONFLICT (id_data) DO UPDATE
@@ -171,7 +179,7 @@ BEGIN
     WITH origem AS (
         SELECT *
         FROM dblink(
-            'host=localhost port=5433 dbname=futebol_ml user=postgres password=Teste55',
+            source_connection,
             'SELECT id_partida, temporada, rodada, data::date, id_mandante, id_visitante, gols_mandante, gols_visitante FROM partidas'
         ) AS p(
             id_partida INTEGER,
@@ -246,7 +254,7 @@ BEGIN
     )
     SELECT *
     FROM dblink(
-        'host=localhost port=5433 dbname=futebol_ml user=postgres password=Teste55',
+        source_connection,
         'SELECT id_partida, posse_mandante, posse_visitante, chutes_mandante, chutes_visitante, chutes_gol_mandante, chutes_gol_visitante, passes_mandante, passes_visitante, passes_certos_mandante, passes_certos_visitante, precisao_passes_api_mandante, precisao_passes_api_visitante, escanteios_mandante, escanteios_visitante, xg_mandante, xg_visitante, chutes_dentro_area_mandante, chutes_dentro_area_visitante, chutes_fora_area_mandante, chutes_fora_area_visitante, grandes_chances_mandante, grandes_chances_visitante, grandes_chances_marcadas_mandante, grandes_chances_marcadas_visitante FROM estatisticas_partida'
     ) AS e(
         id_partida INTEGER, posse_mandante NUMERIC, posse_visitante NUMERIC,
@@ -290,8 +298,8 @@ BEGIN
     INSERT INTO fato_estatisticas_jogador
     SELECT *
     FROM dblink(
-        'host=localhost port=5433 dbname=futebol_ml user=postgres password=Teste55',
-        'SELECT id_partida, temporada, id_jogador, nome_jogador, id_time, nome_time, jogou, gols, chutes, chutes_no_alvo, xg, passes FROM estatisticas_jogador WHERE temporada = 2026'
+        source_connection,
+        'SELECT id_partida, temporada, id_jogador, nome_jogador, id_time, nome_time, jogou, gols, chutes, chutes_no_alvo, xg, passes FROM estatisticas_jogador'
     ) AS j(
         id_partida INTEGER, temporada INTEGER, id_jogador INTEGER,
         nome_jogador VARCHAR(150), id_time INTEGER, nome_time VARCHAR(100),
@@ -313,7 +321,7 @@ BEGIN
     WITH origem AS (
         SELECT *
         FROM dblink(
-            'host=localhost port=5433 dbname=futebol_ml user=postgres password=Teste55',
+            source_connection,
             'SELECT pr.id_previsao, pr.id_partida, pr.prob_mandante, pr.prob_empate, pr.prob_visitante, pr.modelo, pr.classe_prevista, pr.data_previsao, p.gols_mandante, p.gols_visitante, pr.gols_mandante_previstos, pr.gols_visitante_previstos, pr.placar_mandante_previsto, pr.placar_visitante_previsto, pr.classe_prevista_gols FROM previsoes pr JOIN partidas p ON p.id_partida = pr.id_partida WHERE pr.classe_prevista IS NOT NULL'
         ) AS p(
             id_previsao INTEGER,

@@ -1,2 +1,5 @@
 .env
 *.pkl
+
+# Local configuration may contain credentials.
+**/config.py
